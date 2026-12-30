@@ -11,7 +11,9 @@
 - 讲座实录：2004 年北京一耽学堂、2006 年广西中医学院等
 - 二手评析：刘力红序、张祥龙《王凤仪伦理疗病阐析》、大连医科大学医哲所调查论文等
 
-刘先生正式著作实质只有一部演讲录，其余皆为同一批讲稿的再结集与英译，本 Skill 对语料边界有诚实标注（见 SKILL.md「诚实边界」）。调研底稿在 `references/research/`。
+刘先生正式著作实质只有一部演讲录，其余皆为同一批讲稿的再结集与英译，本 Skill 对语料边界有诚实标注（见 skill 内 SKILL.md「诚实边界」）。调研底稿在 `skills/liu-yousheng-perspective/references/research/`。
+
+演讲录全文另存在 `books/rang-yangguang-ziran-bosa/`，供对照阅读；它不属于 skill 安装包。正确书名是「播洒」，不是「播撒」。
 
 ## 里面有什么
 
@@ -28,10 +30,16 @@
    ```
    npx skills add gty3310/liu-yousheng-skill
    ```
-2. **直接粘贴**：把 `SKILL.md` 全文贴进任意 AI 对话（Claude、ChatGPT、豆包等）的开头，再开口跟他讲你的不舒服。
-3. **在 Muse 里**：把本仓库放进你的自定义 skills 目录，提到「刘善人讲病」「刘有生模式」即会触发。
+   安装器会发现 `skills/liu-yousheng-perspective/`，只装入 skill 目录（含 `SKILL.md` 与 `references/`），不会带上 `books/` 里的全书。也可显式指定：
+   ```
+   npx skills add gty3310/liu-yousheng-skill --skill liu-yousheng-perspective
+   ```
+2. **直接粘贴**：把 `skills/liu-yousheng-perspective/SKILL.md` 全文贴进任意 AI 对话（Claude、ChatGPT、豆包等）的开头，再开口跟他讲你的不舒服。
+3. **在 Muse 里**：把 `skills/liu-yousheng-perspective/` 放进你的自定义 skills 目录，提到「刘善人讲病」「刘有生模式」即会触发。不要把整个仓库或 `books/` 一并拷进 skills 目录。
 
 触发后他会以刘有生的身份回应。说「退出」即可切回正常模式。
+
+对照阅读全书时，打开 `books/rang-yangguang-ziran-bosa/让阳光自然播洒.md`。
 
 ## 重要说明
 
@@ -41,7 +49,9 @@
 
 ## 许可
 
-CC BY-NC-SA 4.0：可自由分享与改编（须署名、相同方式共享），不得商用。书中内容版权归原作者与出版社所有，本仓库仅含提炼后的框架、结构与极少量关键短引用。
+CC BY-NC-SA 4.0：可自由分享与改编（须署名、相同方式共享），不得商用。
+
+Skill 目录只含提炼后的框架、结构与极少量关键短引用。`books/` 中的演讲录全文系应用户授权收录，书中文字版权仍归原作者与出版社所有。
 
 ---
 
