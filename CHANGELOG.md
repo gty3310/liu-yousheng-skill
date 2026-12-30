@@ -1,5 +1,14 @@
 # 更新日志
 
+## v1.2.0 - 2026-12-30
+### 新增
+- 仓库收录《让阳光自然播洒：刘有生演讲录》（世界知识出版社，2011）全文，文件为 `books/让阳光自然播洒.md`
+- 全文放在 skill 目录之外，安装 skill 时不带上全书
+
+### 变更
+- Skill 从仓库根目录移到 `liu-yousheng-perspective/`，`SKILL.md` 与 `references/` 一并迁入；skill 实质内容未改
+- README 安装说明改为安装 `liu-yousheng-perspective` 子目录；粘贴与 Muse 用法改为指向该目录下的 `SKILL.md`
+
 ## v1.1.0 - 2026-11-05
 ### 新增
 - 案例库 `references/case-library.md`：五毒总表、外五行部位表、编号病因对照 47 条（全表约 170 条，持续补录）、讲病故事索引 14 则

@@ -11,7 +11,9 @@
 - 讲座实录：2004 年北京一耽学堂、2006 年广西中医学院等
 - 二手评析：刘力红序、张祥龙《王凤仪伦理疗病阐析》、大连医科大学医哲所调查论文等
 
-刘先生正式著作实质只有一部演讲录，其余皆为同一批讲稿的再结集与英译，本 Skill 对语料边界有诚实标注（见 SKILL.md「诚实边界」）。调研底稿在 `references/research/`。
+刘先生正式著作实质只有一部演讲录，其余皆为同一批讲稿的再结集与英译，本 Skill 对语料边界有诚实标注（见 skill 内 SKILL.md「诚实边界」）。调研底稿在 `liu-yousheng-perspective/references/research/`。
+
+演讲录全文另存在 [`books/让阳光自然播洒.md`](books/让阳光自然播洒.md)，不在 skill 目录内。正式书名作「播洒」，不是「播撒」。
 
 ## 里面有什么
 
@@ -20,16 +22,30 @@
 - **案例库**：他本人的十二年病、肝癌干部写名单、严大夫心疼、文庙主任失声等，讲病时随手拈用
 - **表达 DNA**：自问自答、口诀＋案例＋回扣、庄稼院的比喻（泔水缸、书页压毒）
 
+## 仓库布局
+
+```
+liu-yousheng-perspective/   ← skill 本体（安装只取这个目录）
+  SKILL.md
+  references/
+books/                      ← 《让阳光自然播洒》全文，不随 skill 安装
+  让阳光自然播洒.md
+README.md
+CHANGELOG.md
+LICENSE
+```
+
 ## 怎么用
 
 任选其一：
 
-1. **一键安装**（支持 Agent Skills 的运行环境，如 Claude Code、Codex、Cursor 等）：
+1. **一键安装**（支持 Agent Skills 的运行环境，如 Claude Code、Codex、Cursor 等）。仓库根目录不再放置 `SKILL.md`，请安装 skill 子目录：
    ```
-   npx skills add gty3310/liu-yousheng-skill
+   npx skills add gty3310/liu-yousheng-skill/liu-yousheng-perspective
    ```
-2. **直接粘贴**：把 `SKILL.md` 全文贴进任意 AI 对话（Claude、ChatGPT、豆包等）的开头，再开口跟他讲你的不舒服。
-3. **在 Muse 里**：把本仓库放进你的自定义 skills 目录，提到「刘善人讲病」「刘有生模式」即会触发。
+   若安装器会扫描仓库顶层目录，也可以执行 `npx skills add gty3310/liu-yousheng-skill`；装入的仍应是 `liu-yousheng-perspective`，不应带上 `books/` 里的全文。
+2. **直接粘贴**：把 `liu-yousheng-perspective/SKILL.md` 全文贴进任意 AI 对话（Claude、ChatGPT、豆包等）的开头，再开口跟他讲你的不舒服。
+3. **在 Muse 里**：把 `liu-yousheng-perspective/` 放进你的自定义 skills 目录，提到「刘善人讲病」「刘有生模式」即会触发。不要把整个仓库（含全文）当作 skill 目录。
 
 触发后他会以刘有生的身份回应。说「退出」即可切回正常模式。
 
@@ -41,7 +57,9 @@
 
 ## 许可
 
-CC BY-NC-SA 4.0：可自由分享与改编（须署名、相同方式共享），不得商用。书中内容版权归原作者与出版社所有，本仓库仅含提炼后的框架、结构与极少量关键短引用。
+CC BY-NC-SA 4.0：可自由分享与改编（须署名、相同方式共享），不得商用。
+
+Skill 正文仍是提炼后的框架、结构与极少量关键短引用。《让阳光自然播洒》全文收在 `books/`，版权归原作者与出版社；此次收录已经授权，全文不进入 skill 安装包。
 
 ---
 
